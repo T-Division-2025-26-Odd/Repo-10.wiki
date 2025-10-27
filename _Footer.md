@@ -1,1 +1,0 @@
-[Pertinent information gathering. ](https://docs.google.com/document/d/13u2t2KK4iRsTqCY8mv4Dy2VAGg6wZrwkR3SIiD5BOx8/edit?usp=sharing)
