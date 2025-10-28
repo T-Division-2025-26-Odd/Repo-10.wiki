@@ -1,1 +1,4 @@
 https://docs.google.com/spreadsheets/d/1WDRDDla4l-dIr8MAluCYIG6Xiv-udxjZCFIQkGzBHnY/edit?usp=sharing[Team info]
+image::
+<img width="1050" height="292" alt="image" src="https://github.com/user-attachments/assets/26237dbd-1b39-4ac3-afad-b6ea5fee0339" />
+[alt]
