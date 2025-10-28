@@ -1,2 +1,1 @@
-image::<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/dc4f98d3-b18c-48f8-8b61-595f41f153c7" />[alt]
-
+.
