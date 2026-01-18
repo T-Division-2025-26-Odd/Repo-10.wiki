@@ -1,3 +1,6 @@
+ARROW FIRING BOT – Motor Calculations
+This repository contains the motor selection methodology and calculations for the ARROW FIRING BOT project, where motors are selected primarily based on required torque and then matched with suitable RPM.
+
 ## DC MOTOR
 1. Given Data
 
