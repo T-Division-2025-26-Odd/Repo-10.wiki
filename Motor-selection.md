@@ -1,3 +1,4 @@
+## DC MOTOR
 1. Given Data
 
 Motor speed:
@@ -42,7 +43,7 @@ T=0.7491×0.0215=0.0161 N-m
 T=0.0161×10.197=0.164 kg-cm
 	​
 
-✅ Rated Torque at 12 V
+ Rated Torque at 12 V
 
 T≈0.164 kg-cm
 	​
@@ -67,19 +68,15 @@ Coefficient of friction (Aluminium)	0.4
 
 ## SERVO MOTOR CALCULATIONS
 
-### Given:
+ Given:
 
 Weight used directly:  
 W = 2 kg
 
-
-
-### Wheel radius:
+ Wheel radius:
 r = 2.15 cm
 
-
-
-### Torque required:
+Torque required:
 T = W × r  
 T = 2 × 2.15  
 T = 4.3 kg-cm
