@@ -82,7 +82,6 @@ T = 2 × 2.15
 T = 4.3 kg-cm
 
 
-
-### Total torque (including F.O.S = 1.5):
+Total torque (including F.O.S = 1.5):
 T = 4.3 × 1.5  
 T = 6.45 kg-cm
