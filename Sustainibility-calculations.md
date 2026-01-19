@@ -1,22 +1,22 @@
 ## Embodied enrgy
 ![embodied energy (1)](https://github.com/user-attachments/assets/2a369888-7e87-492d-8cd8-f3ad415a72f0)
 
-**Justification for the Material Used: Steel Rod**
+**Justification for the Material Used: Aluminium Steel Rod**
 
-* **High Strength and Load-Bearing Capacity:**
-  Steel rods provide excellent mechanical strength and structural stability, making them ideal for supporting components and withstanding continuous mechanical loads without deformation.
+* **High Strength-to-Weight Ratio:**
+  Aluminium steel rods offer sufficient structural strength while being significantly lighter than conventional steel, reducing overall system weight and improving efficiency.
 
-* **Durability and Long Service Life:**
-  Steel has high resistance to wear, fatigue, and impact. Its long lifespan reduces the need for frequent replacement, thereby lowering overall material consumption and embodied energy over time.
+* **Lower Embodied Energy (When Recycled):**
+  Although primary aluminium has high embodied energy, recycled aluminium requires up to 95% less energy, making aluminium steel rods an energy-efficient and sustainable choice.
 
-* **Recyclability and Circular Use:**
-  Steel is 100% recyclable without loss of properties. Recycled steel requires significantly less energy than primary steel production, reducing embodied energy and environmental impact.
+* **Corrosion Resistance:**
+  Aluminium naturally forms an oxide layer that resists corrosion, increasing durability and reducing maintenance and replacement frequency.
 
-* **Structural Reliability and Safety:**
-  Steel rods ensure safe and rigid construction, especially in mechanical and rotating systems, minimizing failure risks and improving system reliability.
+* **Recyclability:**
+  Aluminium is fully recyclable without loss of material properties, supporting circular economy practices and reducing environmental impact.
 
-* **Availability and Standardization:**
-  Steel rods are widely available, cost-effective, and standardized, reducing manufacturing complexity, energy usage in processing, and material wastage.
+* **Ease of Fabrication:**
+  Aluminium rods are easy to machine, cut, and assemble, reducing manufacturing time, energy consumption, and production costs.
 
-* **Reduced Embodied Energy through Recycling:**
-  By using recycled or partially recycled steel, the embodied energy can be significantly reduced compared to virgin materials, contributing to a more sustainable and environmentally responsible design.
+* **Long Lifespan and Sustainability:**
+  The combination of durability, lightweight construction, and recyclability results in a long service life with reduced embodied energy over the product lifecycle.
