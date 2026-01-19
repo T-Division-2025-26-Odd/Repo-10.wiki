@@ -1,6 +1,5 @@
 ## Embodied enrgy
-
-![embodied energy](https://github.com/user-attachments/assets/a0257224-1fd4-41f1-bc64-3c57ce0c43fe)
+![embodied energy (1)](https://github.com/user-attachments/assets/2a369888-7e87-492d-8cd8-f3ad415a72f0)
 
 Justification for the material used:
 Acrylic sheet
