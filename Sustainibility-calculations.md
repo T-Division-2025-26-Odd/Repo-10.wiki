@@ -1,16 +1,22 @@
 ## Embodied enrgy
 ![embodied energy (1)](https://github.com/user-attachments/assets/2a369888-7e87-492d-8cd8-f3ad415a72f0)
 
-Justification for the material used:
-Acrylic sheet
-Lower Embodied Energy: Acrylic sheet has a lower embodied energy compared to materials like glass or metal. The manufacturing process of acrylic sheets requires less energy, resulting in a reduced environmental impact.
+**Justification for the Material Used: Steel Rod**
 
-Energy-Efficient Production: The production of acrylic sheet involves less energy-intensive processes compared to alternatives. This lower energy requirement contributes to a reduced carbon footprint during manufacturing.
+* **High Strength and Load-Bearing Capacity:**
+  Steel rods provide excellent mechanical strength and structural stability, making them ideal for supporting components and withstanding continuous mechanical loads without deformation.
 
-Recyclability: Acrylic sheet is recyclable, allowing for the reuse of materials and reducing the need for energy-intensive production from raw resources. Proper recycling practices can further decrease the overall embodied energy associated with acrylic sheet usage.
+* **Durability and Long Service Life:**
+  Steel has high resistance to wear, fatigue, and impact. Its long lifespan reduces the need for frequent replacement, thereby lowering overall material consumption and embodied energy over time.
 
-Lightweight Construction: Acrylic sheet is lightweight, which leads to lower transportation energy costs. Its reduced weight translates to improved energy efficiency during transportation, contributing to lower carbon emissions.
+* **Recyclability and Circular Use:**
+  Steel is 100% recyclable without loss of properties. Recycled steel requires significantly less energy than primary steel production, reducing embodied energy and environmental impact.
 
-Long Lifespan: Acrylic sheet has a long lifespan and retains its physical properties over time. Its durability and resistance to degradation minimize the need for frequent replacements, resulting in lower embodied energy associated with maintenance and replacement activities.
+* **Structural Reliability and Safety:**
+  Steel rods ensure safe and rigid construction, especially in mechanical and rotating systems, minimizing failure risks and improving system reliability.
 
-On using the alternate material, the embodied energy reduced by 34%
+* **Availability and Standardization:**
+  Steel rods are widely available, cost-effective, and standardized, reducing manufacturing complexity, energy usage in processing, and material wastage.
+
+* **Reduced Embodied Energy through Recycling:**
+  By using recycled or partially recycled steel, the embodied energy can be significantly reduced compared to virgin materials, contributing to a more sustainable and environmentally responsible design.
