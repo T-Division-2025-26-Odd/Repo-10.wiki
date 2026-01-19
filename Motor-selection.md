@@ -69,7 +69,7 @@ r = 2.15 cm
 Torque required:
 T = W × r  
 T = 200 × 2.15  
-T = 43 g-cm
+T = 430 g-cm
 Total torque (including F.O.S = 1.5):
 T = 430 × 1.5  
 T = 645 g-cm
