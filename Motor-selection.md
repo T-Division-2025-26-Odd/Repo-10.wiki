@@ -15,27 +15,17 @@ W=1872.73 g=1.87273 kg
 
 Supply voltage: 12 V
 
-2. Coefficient of Friction (Aluminium Rod on Aluminium Sheet)
-
-Typical kinetic coefficient of friction for aluminium-on-aluminium:
-μ=0.4
-	​
-
-
-3. Horizontal Force Calculation
-
-Formula:
-
-F=μ×W
-F=0.4×1.87273=0.7491
+2. Tension force in bow belt 
+ T=0.4 (using spring scale )
+distance=0.04m
 	​
 
 4. Torque Calculation
 
 Formula:
 
-T=F×r
-T=0.7491×0.0215=0.0161 N-m
+T=force X distance
+T=0.4×0.04=0.0161 N-m
 	​
 
 5. Convert Torque to kg-cm (Rated Torque)
