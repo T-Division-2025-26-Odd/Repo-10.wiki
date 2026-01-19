@@ -61,20 +61,15 @@ Coefficient of friction (Aluminium)	0.4
 
 ## SERVO MOTOR CALCULATIONS
 
- Given:
-
+Given:
 Weight used directly:  
-W = 2 kg
-
+W = 200 g
  Wheel radius:
 r = 2.15 cm
-
 Torque required:
 T = W × r  
-T = 2 × 2.15  
-T = 4.3 kg-cm
-
-
+T = 200 × 2.15  
+T = 43 g-cm
 Total torque (including F.O.S = 1.5):
-T = 4.3 × 1.5  
-T = 6.45 kg-cm
+T = 430 × 1.5  
+T = 645 g-cm
